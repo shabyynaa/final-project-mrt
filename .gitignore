@@ -1,0 +1,22 @@
+# Auto-backup & temporary Blender files
+*.blend1
+*.blend2
+*.blend@
+*.btx
+
+# Render outputs & heavy cache
+render/
+renders/
+cache/
+bake/
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
