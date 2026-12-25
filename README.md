@@ -10,7 +10,7 @@ Animasi pendek edukatif (*storytelling*) mengenai pengalaman seseorang yang pert
 ```text
 final-project-mrt/
 ├── assets/
-│   ├── environment/   # (Orang 1) peron_modular.blend, tap_in_gate.blend, psd.blend, props_stasiun.blend, interior_mrt.blend, mrt_train.blend, lighting_stasiun.blend
+│   ├── environment/   # (Orang 1) peron_modular.blend, tap_in_gate.blend, psd.blend, props_stasiun.blend, interior_mrt.blend, body_mrt.blend, lighting_stasiun.blend
 │   └── character/     # (Orang 2) karakter_utama.blend, figuran.blend
 ├── textures/
 │   ├── pbr/           # Tekstur PBR 1K-2K (granit, stainless steel, beton, kain)
@@ -43,6 +43,6 @@ File `.blend` bersifat biner sehingga **1 file `.blend` hanya boleh diedit oleh 
 
 | Kategori | Nama Aset | Kreator / Sumber | Lisensi | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| Model 3D | Kereta MRT | *(isi)* | *(isi)* | *(isi)* |
+| Model 3D | Transperth A-series 90s Electric Passenger Train (base MRT) | JoTrain The Aussie (`@Jotrain`) / Sketchfab | Free Standard | https://sketchfab.com/3d-models/transperth-a-series-90s-electric-passenger-train-2be42ce40ccd4fc0bfcf1eee2fa0ce43 |
 | Tekstur PBR | *(isi)* | *(isi)* | CC0 | *(isi)* |
 | Audio / SFX | *(isi)* | *(isi)* | *(isi)* | *(isi)* |
